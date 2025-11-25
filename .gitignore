@@ -37,7 +37,7 @@ Thumbs.db
 
 # Project specific
 audit_trail.csv
-*.mp4
+# *.mp4
 *.mov
 *.avi
 
