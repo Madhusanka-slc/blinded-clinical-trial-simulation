@@ -132,3 +132,7 @@ python blinded_trial_simulation.py
 This setup ensures **reproducibility, fairness, and integrity**, demonstrating that the algorithm is truly cheat-proof and suitable for clinical trial simulations.
 
 ---
+
+## 🎥 Video Explanation
+
+[Watch the demo video](blinded_simulation_demo.mp4)
